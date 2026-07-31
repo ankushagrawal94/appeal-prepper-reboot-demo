@@ -1,0 +1,19 @@
+# Reboot local state and generated clients.
+.rbt/
+backend/api/
+web/src/api/
+
+# Secrets.
+.env
+
+# Python environments and caches.
+.venv/
+__pycache__/
+*.py[cod]
+.mypy_cache/
+.pytest_cache/
+
+# Frontend dependencies and output.
+web/node_modules/
+web/dist/
+*.tsbuildinfo
