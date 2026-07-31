@@ -10,6 +10,20 @@ checked-in Appeal Prepper evidence. Its durable order, payment-event, and
 report semantics are intended to remain when the fixture boundary is replaced
 with the existing report export path.
 
+## Prerequisite: a running Docker daemon
+
+Reboot runs a local Envoy proxy in development, so the Docker CLI must be able
+to reach a running Docker-compatible daemon. On macOS with Colima:
+
+```sh
+colima start
+docker info
+```
+
+Docker Desktop is also supported. If Reboot reports that it cannot connect to
+`/var/run/docker.sock`, the daemon is not running; the application code has
+not started yet.
+
 ## Run it
 
 This project is pinned to Python 3.11 because Reboot 1.4.0's gRPC dependency
