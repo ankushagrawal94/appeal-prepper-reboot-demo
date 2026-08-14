@@ -8,7 +8,7 @@ import {
 
 const CHECKOUT_ID = "appeal-prepper-paid-report-checkout";
 const REPORT_PRICE_CENTS = 1000;
-const APPEAL_PREPPER_URL = "https://ankushagrawal.com/appeal-prep/";
+const APPEAL_PREPPER_URL = "https://sfpropertytax.com/";
 
 function orderIdFromUrl(): string | null {
   return new URLSearchParams(window.location.search).get("orderId")?.trim() || null;
